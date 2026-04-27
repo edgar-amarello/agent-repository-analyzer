@@ -1,0 +1,17 @@
+# Entorno y Secretos
+.env
+.env.example
+__pycache__/
+*.pyc
+
+# Datos del repositorio (Ignorar carpetas de clientes, mantener el README)
+repositories/*
+!repositories/README.md
+
+# Archivos de base de datos local de ADK
+.adk/
+session.db
+
+# Otros
+.DS_Store
+*.zip

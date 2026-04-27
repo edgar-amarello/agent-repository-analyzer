@@ -1,0 +1,74 @@
+{
+    "categorias": {
+        "QML_COMPONENTES": [
+            ".qml"
+        ],
+        "QT_PROYECTO": [
+            ".pro",
+            ".pri",
+            ".qrc",
+            ".user"
+        ],
+        "BACKEND_CPP": [
+            ".cpp",
+            ".h",
+            ".c"
+        ],
+        "LOGICA_JAVASCRIPT": [
+            ".js"
+        ],
+        "WEB_ASSETS": [
+            ".html",
+            ".htm",
+            ".css",
+            ".scss",
+            ".sass",
+            ".less",
+            ".ts"
+        ],
+        "LOGICA": [
+            ".py",
+            ".java",
+            ".cs",
+            ".go",
+            ".rb",
+            ".php",
+            ".swift",
+            ".kt",
+            ".m",
+            ".scala"
+        ],
+        "CONFIGURACION": [
+            ".json",
+            ".xml",
+            ".yml",
+            ".yaml",
+            ".toml",
+            ".ini",
+            ".cfg",
+            ".properties",
+            ".conf"
+        ],
+        "RECURSOS_SISTEMA": [
+            ".rc",
+            ".manifest",
+            ".def"
+        ],
+        "BASE_DE_DATOS": [
+            ".sql"
+        ],
+        "SCRIPTS": [
+            ".sh",
+            ".bat",
+            ".ps1",
+            "dockerfile",
+            "makefile",
+            "gemfile",
+            "procfile"
+        ],
+        "DOCUMENTACION": [
+            ".bak2",
+            ".txt"
+        ]
+    }
+}

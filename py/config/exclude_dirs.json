@@ -1,0 +1,28 @@
+{
+    "EXCLUDE_DIRS": [
+        "__pycache__",
+        "venv",
+        "env",
+        ".venv",
+        ".env",
+        ".git",
+        ".idea",
+        ".vscode",
+        "site-packages",
+        "dist",
+        "build",
+        "egg-info",
+        ".eggs",
+        ".tox",
+        ".pytest_cache",
+        ".mypy_cache",
+        ".hypothesis",
+        "node_modules",
+        ".ipynb_checkpoints",
+        "lib",
+        "lib64",
+        "include",
+        "Scripts",
+        "bin"
+    ]
+}

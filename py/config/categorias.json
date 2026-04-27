@@ -1,0 +1,94 @@
+{
+    "CATEGORIAS": {
+        "ADK_AGENTS": {
+            "descripcion": "Definiciones de agentes Google ADK: LlmAgent, SequentialAgent, ParallelAgent, LoopAgent",
+            "extensiones": [".py"],
+            "palabras_clave": ["LlmAgent", "SequentialAgent", "ParallelAgent", "LoopAgent", "sub_agents", "output_key"]
+        },
+        "ADK_TOOLS": {
+            "descripcion": "Herramientas ADK: FunctionTool, AgentTool, MCPToolset, ToolContext",
+            "extensiones": [".py"],
+            "palabras_clave": ["FunctionTool", "AgentTool", "MCPToolset", "tool_context", "@tool", "tools="]
+        },
+        "ADK_CALLBACKS": {
+            "descripcion": "Callbacks ADK: before_model, before_tool, before_agent, after_*",
+            "extensiones": [".py"],
+            "palabras_clave": ["before_model_callback", "before_tool_callback", "before_agent_callback", "after_agent_callback", "CallbackContext"]
+        },
+        "FASTAPI_ENDPOINTS": {
+            "descripcion": "Routers y endpoints FastAPI con sus handlers HTTP",
+            "extensiones": [".py"],
+            "palabras_clave": ["APIRouter", "@router.get", "@router.post", "@app.get", "@app.post", "FastAPI"]
+        },
+        "PYDANTIC_SCHEMAS": {
+            "descripcion": "Modelos Pydantic para request/response/config y validación",
+            "extensiones": [".py"],
+            "palabras_clave": ["BaseModel", "BaseSettings", "Field", "model_validator", "validator"]
+        },
+        "MCP_SERVERS": {
+            "descripcion": "Servidores MCP que exponen herramientas via protocolo JSON-RPC sobre SSE/HTTP",
+            "extensiones": [".py"],
+            "palabras_clave": ["MCPServer", "mcp", "json-rpc", "list_tools", "call_tool", "SSE"]
+        },
+        "INFRASTRUCTURE_SERVICES": {
+            "descripcion": "Servicios de infraestructura: Redis, Firestore, Cloud SQL, Pub/Sub, Cloud Storage, Vertex AI",
+            "extensiones": [".py"],
+            "palabras_clave": ["redis", "firestore", "sqlalchemy", "pubsub", "storage", "aiplatform", "SessionService"]
+        },
+        "PROMPTS_INSTRUCTIONS": {
+            "descripcion": "Archivos Python que contienen prompts e instrucciones para agentes LLM",
+            "extensiones": [".py"],
+            "palabras_clave": ["instruction=", "system_prompt", "PROMPT", "prompt_agent"]
+        },
+        "FRONTEND_COMPONENTS": {
+            "descripcion": "Componentes Preact/React del widget conversacional (anabot-front)",
+            "extensiones": [".tsx", ".ts"],
+            "palabras_clave": ["h(", "Fragment", "useState", "useEffect", "Component", "export default"]
+        },
+        "FRONTEND_SERVICES": {
+            "descripcion": "Servicios de API y utilidades TypeScript del widget frontend",
+            "extensiones": [".ts"],
+            "palabras_clave": ["fetch(", "axios", "EventSource", "WebSocket", "api.", "client."]
+        },
+        "CONFIGURATION": {
+            "descripcion": "Archivos de configuración: pyproject.toml, .env.example, JSON de config, settings",
+            "extensiones": [".toml", ".json", ".cfg", ".ini", ".properties", ".conf"],
+            "palabras_clave": ["[project]", "dependencies", "settings", "config"]
+        },
+        "CICD_PIPELINE": {
+            "descripcion": "Pipelines de CI/CD: .gitlab-ci.yml, cloudbuild.yaml, GitHub Actions",
+            "extensiones": [".yml", ".yaml"],
+            "palabras_clave": ["stages:", "jobs:", "script:", "deploy:", "gcloud", "docker build"]
+        },
+        "INFRASTRUCTURE_AS_CODE": {
+            "descripcion": "Docker Compose, Dockerfiles, manifiestos de infraestructura",
+            "extensiones": [".yml", ".yaml", "dockerfile"],
+            "palabras_clave": ["services:", "image:", "FROM", "COPY", "RUN", "ENTRYPOINT"]
+        },
+        "DEV_WORKFLOW": {
+            "descripcion": "Makefile y scripts de automatización del flujo de desarrollo",
+            "extensiones": ["makefile", ".sh", ".bat"],
+            "palabras_clave": ["install:", "run:", "test:", "lint:", "deploy:", ".PHONY"]
+        },
+        "DOCUMENTATION": {
+            "descripcion": "Documentación Markdown: README, GEMINI.md, CHANGELOG, design docs, guías",
+            "extensiones": [".md", ".txt"],
+            "palabras_clave": ["# ", "## ", "### "]
+        },
+        "TESTS_EVALUATION": {
+            "descripcion": "Tests unitarios, de integración y datasets de evaluación de agentes ADK",
+            "extensiones": [".py", ".json"],
+            "palabras_clave": ["pytest", "unittest", "def test_", "assert", "EvalDataset", "evaluation"]
+        },
+        "STYLING": {
+            "descripcion": "Archivos de estilos CSS/SCSS para el widget frontend",
+            "extensiones": [".css", ".scss", ".sass", ".less"],
+            "palabras_clave": [".chat", ".widget", ".button", "@media", "var(--"]
+        },
+        "BUILD_CONFIG": {
+            "descripcion": "Configuración de build del frontend: vite.config, tsconfig, etc.",
+            "extensiones": [".ts", ".json"],
+            "palabras_clave": ["vite", "tsconfig", "compilerOptions", "defineConfig", "build"]
+        }
+    }
+}
